@@ -1,0 +1,7 @@
+{
+  "windsor-shopping": {
+    "type": "http",
+    "url": "https://mcp.windsor.ai/shopping/",
+    "description": "Windsor.ai for Shopping Feeds: Google Merchant Center, Google Ads, Meta Ads, Microsoft Ads, Google Analytics 4, Google Search Console, Shopify and WooCommerce data and write actions"
+  }
+}
